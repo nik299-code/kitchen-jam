@@ -791,3 +791,14 @@ mark { background: var(--yuzu-wash, #fff0bf); color: inherit; border-radius: 3px
   .support-page .bar__nav { display: none; }
 }
 
+/* Release week: a plum strip above the bar, in the app's own launch colours
+   (plum #33193f, cream #fff3df — the splash and first-run gate). It scrolls
+   away with the page so the sticky bar is unchanged. Remove when the
+   release week ends. */
+.launch-banner {
+  margin: 0; padding: 10px var(--gutter);
+  background: #33193f; color: #fff3df;
+  font: 400 14px/1.4 var(--body); text-align: center;
+}
+.launch-banner strong { font-weight: 700; }
+.launch-banner a { color: inherit; }
